@@ -9,7 +9,7 @@ System requirements:
 *	Download PrestaShop 1.7 from https://www.prestashop.com/en/previous-versions and install it
 * 	MySQL 5.6 or greater (or MariaDB 10 or greater)
 * 	EVO Payments Merchant ID / password
-* 	EVO Payments payment plugin distribution package. Download the code as a zip file, unzip it, create a new folder called "evo", copy the extracted files to the evofolder and zip it to create "evo.zip".
+* 	EVO Payments payment plugin distribution package. Download the code as a zip file, unzip it, create a new folder called "evo", copy the extracted files to the evo folder and zip it to create "evo.zip".
 
 Before we dive into installation part, we have the below assumptions:
 * You have installed PHP and PrestaShop 1.7 properly
